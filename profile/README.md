@@ -1,10 +1,12 @@
 <div align="center">
 
-# Uvi Labs
-
-### Build with confidence. Connect without limits.
-
-**Intelligent systems · Secure foundations · Resilient connections**
+<p align="center">
+  <img
+    src="./assets/uvi-labs-banner.png"
+    alt="Uvi Labs — Build with confidence. Connect without limits."
+    width="100%"
+  />
+</p>
 
 [![GitHub Organisation](https://img.shields.io/badge/GitHub-Uvi%20Labs-181717?style=flat-square&logo=github)](https://github.com/Uvi-labs)
 ![Focus](https://img.shields.io/badge/Focus-Security%20by%20Design-168C78?style=flat-square)
@@ -24,7 +26,7 @@ We believe technology should not only become more intelligent, but also more tru
 
 ## Our products
 
-### [PatchBeacon](https://github.com/Uvi-labs/PatchBeacon)
+### PatchBeacon
 
 **Trust the evidence. Not just the output.**
 
@@ -40,18 +42,7 @@ PatchBeacon is designed to help developers establish confidence in changes produ
 **Focus:** AI coding agents · MCP · Developer infrastructure · Software assurance  
 **Stage:** Active development
 
-[Explore PatchBeacon →](https://github.com/Uvi-labs/PatchBeacon)
 
-### ReviewBot
-
-**Better reviews. Stronger code. Faster delivery.**
-
-An intelligent pull request review product designed to help developers identify actionable issues, improve code quality and reduce repetitive review work in GitHub workflows.
-
-Its product direction includes context-aware review comments, potential defect detection, security-oriented feedback and configurable review policies, with human control over merge decisions.
-
-**Focus:** GitHub Apps · AI-assisted code review · Developer productivity  
-**Stage:** Active development
 
 ### PassAm
 
@@ -71,7 +62,6 @@ Its product direction includes nearby peer discovery, mesh networking, transpare
 | Product | Problem | Approach |
 | :--- | :--- | :--- |
 | PatchBeacon | The trust gap in AI-assisted development | Evidence-based code verification |
-| ReviewBot | Repetitive and inconsistent code reviews | AI-assisted pull request feedback |
 | PassAm | Dependence on continuous internet connectivity | Offline-first peer-to-peer communication |
 
 ReviewBot asks what could be improved in a code change. PatchBeacon asks what evidence supports confidence in that change. PassAm extends our commitment to resilience beyond software development into mobile communication.
