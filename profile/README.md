@@ -16,11 +16,10 @@
 
 </div>
 
----
 
 ## About Uvi Labs
 
-Uvi Labs is an early-stage technology initiative building intelligent developer infrastructure and resilient communication products.
+Uvi Labs is an early-stage technology startup building intelligent developer infrastructure and resilient communication products.
 
 We believe technology should not only become more intelligent, but also more trustworthy, accessible and resilient. Our mission is to help developers, organisations and communities overcome practical challenges in software engineering, AI-assisted development and digital connectivity.
 
