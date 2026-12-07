@@ -63,7 +63,7 @@ Its product direction includes nearby peer discovery, mesh networking, transpare
 | PatchBeacon | The trust gap in AI-assisted development | Evidence-based code verification |
 | PassAm | Dependence on continuous internet connectivity | Offline-first peer-to-peer communication |
 
-ReviewBot asks what could be improved in a code change. PatchBeacon asks what evidence supports confidence in that change. PassAm extends our commitment to resilience beyond software development into mobile communication.
+PatchBeacon asks what evidence supports confidence in that change. PassAm extends our commitment to resilience beyond software development into mobile communication.
 
 ## Engineering principles
 
@@ -74,7 +74,6 @@ ReviewBot asks what could be improved in a code change. PatchBeacon asks what ev
 - **Resilience:** design for failure, limited connectivity and graceful degradation.
 - **Open collaboration:** clear documentation, constructive feedback and transparent technical decisions.
 
-These are engineering commitments, not claims of independent security certification or completed audits.
 
 ## Technology interests
 
